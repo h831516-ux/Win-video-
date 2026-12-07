@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "win-video",
+    "slug": "snack-f484d538-a09d-44f1-88b3-2ef9acb4062f",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "WIN VIDEO is a live streaming community where users enjoy live video streaming, audio rooms, PK battles, virtual gifts, coins, chat, host and agency services, rewards, wallet, recharge and withdrawals."
+  }
+}
