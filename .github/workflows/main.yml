@@ -39,7 +39,10 @@ jobs:
 
       - name: Install EAS CLI
         run: npm install -g eas-cli
-
+      - name: Initialize EAS Project
+        run: npx eas-cli@latest init --account mhakhe --non-interactive
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
       - name: Build WIN VIDEO APK
         run: eas build --platform android --profile preview --non-interactive
         env:
