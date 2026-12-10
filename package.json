@@ -1,4 +1,4 @@
-{
+{"version": "1.0.0",
   "license": "0BSD",
   "main": "index.js",
   "dependencies": {
